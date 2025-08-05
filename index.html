@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"> <title>Projeto Color</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-color: #111;
+        transition: background-color 0.6s ease;
+    }
+    h3 {
+        color: white;
+        margin: 10px;
+        text-align: center;
+        cursor: pointer;
+        transition: color 0.4s ease;
+        }
+    h1 {
+        color: white;
+        margin: 240px;
+        text-align: center;
+        transition: color 0.4s ease;
+        }
+    </style>
+ </head>
+<body>
+    <h3 id="h3">Dark/Light</h3>
+    <h1 id="h1">Olá seja bem vindo ao meu site!</h1>
+
+
+<script>
+    const h3 = document.getElementById("h3");
+    const h1 = document.getElementById("h1");
+    const body = document.body;
+    // seloku nao cumpensa
+
+    let modoEscuro = true;
+
+    function alternarTudo() {
+        const fundoAtual = getComputedStyle(body).backgroundColor;
+    if (fundoAtual === "rgb(17, 17, 17)") {
+        // Modo claro
+        h3.style.color = "black";
+        h1.style.color = "black";
+        body.style.backgroundColor = "white";
+   
+} else {
+    // Voltar para escuro
+    h3.style.color = "white";
+    h1.style.color = "white";
+    body.style.backgroundColor = "#111";
+
+   }
+}
+
+    h3.addEventListener("click", alternarTudo)
+</script>
+
+</body>
+</html>
